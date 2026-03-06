@@ -212,3 +212,26 @@ FUNCTION setStatus(newStatus)
     SET status ← newStatus
 
 END FUNCTION
+
+
+6. LibraryRules Class
+
+The LibraryRules class defines borrowing policies.
+
+Constructor
+
+FUNCTION LibraryRules()
+
+    SET borrowLimit ← 5
+    SET reservationExpiryDays ← 3
+
+END FUNCTION
+
+Display Rules
+
+FUNCTION displayRules()
+
+    DISPLAY "Maximum borrow limit = 5 books"
+    DISPLAY "Reservation expires after 3 days"
+
+END FUNCTION
