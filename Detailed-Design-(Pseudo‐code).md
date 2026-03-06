@@ -43,3 +43,49 @@ FUNCTION displayDashboard()
     DISPLAY "User Dashboard"
 
 END FUNCTION
+
+
+
+2. Member Class (Derived from User)
+
+The Member class represents library members who can borrow and return books.
+
+Constructor
+
+FUNCTION Member(id, name, email, password)
+
+    CALL User constructor
+
+END FUNCTION
+
+Borrow Book
+
+FUNCTION borrowBook(bookId)
+
+    DISPLAY "Borrowing book with ID: " + bookId
+
+END FUNCTION
+
+Return Book
+
+FUNCTION returnBook(bookId)
+
+    DISPLAY "Returning book with ID: " + bookId
+
+END FUNCTION
+
+Search Book
+
+FUNCTION searchBook(title)
+
+    DISPLAY "Searching for book titled: " + title
+
+END FUNCTION
+
+Member Dashboard
+
+FUNCTION memberDisplayDashboard()
+
+    DISPLAY "Member Dashboard"
+
+END FUNCTION
