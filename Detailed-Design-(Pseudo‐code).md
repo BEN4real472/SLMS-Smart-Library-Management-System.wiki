@@ -134,3 +134,49 @@ FUNCTION generateReport()
     DISPLAY "Generating library report"
 
 END FUNCTION
+
+
+
+4. Administrator Class (Derived from User)
+
+The Administrator class manages system users and system monitoring.
+
+Constructor
+
+FUNCTION Administrator(id, name, email, password)
+
+    CALL User constructor
+
+END FUNCTION
+
+Add User
+
+FUNCTION addUser(userId)
+
+    DISPLAY "Adding user with ID: " + userId
+
+END FUNCTION
+
+Remove User
+
+FUNCTION removeUser(userId)
+
+    DISPLAY "Removing user with ID: " + userId
+
+END FUNCTION
+
+Update User
+
+FUNCTION updateUser(userId)
+
+    DISPLAY "Updating user with ID: " + userId
+
+END FUNCTION
+
+Generate System Report
+
+FUNCTION generateSystemReport()
+
+    DISPLAY "Generating system report"
+
+END FUNCTION
