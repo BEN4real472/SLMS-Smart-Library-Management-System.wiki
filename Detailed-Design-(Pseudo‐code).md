@@ -272,3 +272,53 @@ FUNCTION displaySystemStatus()
     DISPLAY "System running normally"
 
 END FUNCTION
+
+
+8. Main Program
+
+The main program controls the execution of the system.
+
+START PROGRAM
+
+DISPLAY "Smart Library Management System Starting"
+
+CREATE LibrarySystem object
+
+CALL startSystem()
+
+CREATE LibraryRules object
+
+CALL displayRules()
+
+CREATE Member object
+
+CALL memberDisplayDashboard()
+
+CREATE Librarian object
+
+CALL librarianDisplayDashboard()
+
+CREATE Administrator object
+
+CALL adminDisplayDashboard()
+
+CALL displaySystemStatus()
+
+CALL shutdownSystem()
+
+END PROGRAM
+
+
+Object-Oriented Principles Demonstrated
+Inheritance
+
+Member, Librarian, and Administrator inherit from the User class.
+
+Encapsulation
+
+Class attributes are protected or private and accessed through member functions.
+
+
+Polymorphism
+
+Different user types override their own dashboard or role-specific functions.
