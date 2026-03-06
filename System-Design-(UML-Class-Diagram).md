@@ -1,6 +1,11 @@
 <div align="center">
 
-<img width="800" alt="SLMS UML Class Diagram" src="https://github.com/user-attachments/assets/82b4235d-5eb4-4631-8b9b-b9c5b97465d6" />
+<a href="https://github.com/user-attachments/assets/82b4235d-5eb4-4631-8b9b-b9c5b97465d6" target="_blank">
+  <img width="800" alt="SLMS UML Class Diagram" src="https://github.com/user-attachments/assets/82b4235d-5eb4-4631-8b9b-b9c5b97465d6" />
+</a>
+
+<br>
+Click the diagram to view full size
 
 </div>
 2. System Overview – Smart Library Management System (SLMS)
