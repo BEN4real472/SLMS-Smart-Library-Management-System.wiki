@@ -1,3 +1,13 @@
+## Smart Library Management System Documentation
+
+### Navigation
+
+- [[Home]]
+- [[Requirements]]
+- [[Class Diagram]]
+- [[Detailed Design (Pseudo-code)]]
+- [[Test Strategy]]
+
 Smart Library Management System (SLMS)
 
 This project implements an object-oriented Smart Library Management System using C++. 
