@@ -89,3 +89,48 @@ FUNCTION memberDisplayDashboard()
     DISPLAY "Member Dashboard"
 
 END FUNCTION
+
+
+3. Librarian Class (Derived from User)
+
+The Librarian class manages books and library records.
+
+Constructor
+
+FUNCTION Librarian(id, name, email, password)
+
+    CALL User constructor
+
+END FUNCTION
+
+Add Book
+
+FUNCTION addBook(bookId)
+
+    DISPLAY "Adding book with ID: " + bookId
+
+END FUNCTION
+
+Update Book
+
+FUNCTION updateBook(bookId)
+
+    DISPLAY "Updating book with ID: " + bookId
+
+END FUNCTION
+
+Remove Book
+
+FUNCTION removeBook(bookId)
+
+    DISPLAY "Removing book with ID: " + bookId
+
+END FUNCTION
+
+Generate Report
+
+FUNCTION generateReport()
+
+    DISPLAY "Generating library report"
+
+END FUNCTION
