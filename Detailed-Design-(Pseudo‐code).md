@@ -235,3 +235,40 @@ FUNCTION displayRules()
     DISPLAY "Reservation expires after 3 days"
 
 END FUNCTION
+
+
+7. LibrarySystem Class
+
+The LibrarySystem class controls the main system operations.
+
+Constructor
+
+FUNCTION LibrarySystem()
+
+    DISPLAY "Library System Initialized"
+
+END FUNCTION
+
+Start System
+
+FUNCTION startSystem()
+
+    DISPLAY "Starting Smart Library Management System"
+
+END FUNCTION
+
+Shutdown System
+
+FUNCTION shutdownSystem()
+
+    DISPLAY "Shutting down library system"
+
+END FUNCTION
+
+Display System Status
+
+FUNCTION displaySystemStatus()
+
+    DISPLAY "System running normally"
+
+END FUNCTION
