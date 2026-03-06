@@ -310,6 +310,7 @@ END PROGRAM
 
 
 Object-Oriented Principles Demonstrated
+
 Inheritance
 
 Member, Librarian, and Administrator inherit from the User class.
