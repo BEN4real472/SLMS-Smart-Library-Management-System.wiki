@@ -180,3 +180,35 @@ FUNCTION generateSystemReport()
     DISPLAY "Generating system report"
 
 END FUNCTION
+
+
+5. Book Class
+
+The Book class represents a library book and its availability status.
+
+Constructor
+
+FUNCTION Book(id, title, author)
+
+    SET bookId ← id
+    SET bookTitle ← title
+    SET bookAuthor ← author
+    SET status ← "Available"
+
+END FUNCTION
+
+Get Status
+
+FUNCTION getStatus()
+
+    RETURN status
+
+END FUNCTION
+
+Set Status
+
+FUNCTION setStatus(newStatus)
+
+    SET status ← newStatus
+
+END FUNCTION
