@@ -1,3 +1,8 @@
+<div align="center">
+
+<img width="800" alt="SLMS UML Class Diagram" src="https://github.com/user-attachments/assets/82b4235d-5eb4-4631-8b9b-b9c5b97465d6" />
+
+</div>
 2. System Overview – Smart Library Management System (SLMS)
 
 The Smart Library Management System (SLMS) is designed using object-oriented principles to manage library users, books, borrowing processes, and library policies. The system consists of several interacting classes that together support the core operations of a library.
