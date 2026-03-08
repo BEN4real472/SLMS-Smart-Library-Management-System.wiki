@@ -92,3 +92,30 @@ Data storage and retrieval
 
 Error handling and invalid input validation
 
+
+
+7. Limitations of the Partial System and Future Improvements
+
+ Limitations of the Current System
+
+The current implementation of the Smart Library Management System (SLMS) represents a partial prototype designed to demonstrate the fundamental structure and object-oriented design of the system. While the system successfully models key components such as users, books, and library rules, several limitations remain.
+
+Limited Functionality
+
+The current version primarily demonstrates system initialization and role-based dashboard displays. Core library operations such as borrowing books, returning books, and managing book inventory are not fully implemented.
+
+No Persistent Data Storage
+
+The system currently does not store data permanently. All information such as users and books exists only during program execution. Once the program terminates, the data is lost. A real-world system would require database integration or file-based storage.
+
+Simplified User Interaction
+
+The interaction with the system is basic and console-based. While the menu-driven interface allows users to navigate the system, it does not include advanced features such as user authentication, role-based login, or input validation.
+
+No Error Handling
+
+The current system has minimal error handling. Invalid inputs or unexpected user behavior may not be properly managed, which could affect system reliability.
+
+Limited Book Management
+
+Although a Book class exists, the system does not yet implement features for adding, removing, searching, or updating books within the library collection.
