@@ -119,3 +119,43 @@ The current system has minimal error handling. Invalid inputs or unexpected user
 Limited Book Management
 
 Although a Book class exists, the system does not yet implement features for adding, removing, searching, or updating books within the library collection.
+
+
+7.2 Future Improvements
+
+To transform the SLMS prototype into a fully functional system, several enhancements can be implemented in future development stages.
+
+User Authentication System
+
+A login system could be implemented to allow users to securely access the system based on their roles (Member, Librarian, Administrator). This would improve system security and role management.
+
+Book Borrowing and Return System
+
+Future versions could allow members to borrow and return books. The system could track book availability and update book status automatically.
+
+Database Integration
+
+The system could be connected to a database management system such as MySQL or SQLite to allow persistent storage of books, users, and transactions.
+
+Advanced Book Management
+
+Additional functionality could allow librarians to:
+
+Add new books
+
+Remove books
+
+Search for books
+
+Update book details
+
+Improved User Interface
+
+The system could be enhanced with a graphical user interface (GUI) or a web-based interface to improve usability and user experience.
+
+Error Handling and Validation
+
+Future development could include more robust input validation and exception handling to ensure that the system handles invalid inputs gracefully.
+
+
+The current implementation successfully demonstrates the core architecture and object-oriented design principles required for a Smart Library Management System. With further development and integration of advanced features, the system can evolve into a comprehensive library management solution capable of supporting real-world library operations.
