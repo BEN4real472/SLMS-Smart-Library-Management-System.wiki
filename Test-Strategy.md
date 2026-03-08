@@ -63,3 +63,32 @@ System shutdown process
 | IDE | Microsoft Visual Studio |
 | Operating System | Windows 11 |
 | Compiler | MSVC (Visual Studio C++ Compiler) |
+
+
+| Test Case ID | Test Objective | Input | Expected Output | Actual Result | Status |
+|--------------|---------------|-------|----------------|---------------|--------|
+| TC01 | Verify that the system initializes correctly | Run the program | System displays startup message | "Smart Library Management System Starting..." displayed | Pass |
+| TC02 | Verify that library rules are displayed | Select option 1 from menu | Reservation rule displayed | "Reservation expires after 3 days." | Pass |
+| TC03 | Verify member dashboard display | Select option 2 | Member dashboard message displayed | "Displaying member dashboard..." | Pass |
+| TC04 | Verify librarian dashboard display | Select option 3 | Librarian dashboard message displayed | "Displaying librarian dashboard..." | Pass |
+| TC05 | Verify administrator dashboard display | Select option 4 | Administrator dashboard message displayed | "Displaying administrator dashboard..." | Pass |
+| TC06 | Verify system exit | Select option 5 | System shutdown message displayed | "Shutting down Library System..." | Pass |
+
+
+5. Expected Outcomes
+
+The expected outcome of the testing process is to ensure that all system components operate as intended and that the system correctly responds to user inputs. Successful test results confirm that the system meets the functional requirements of the partial implementation.
+
+
+6. Future Testing Considerations
+
+Future enhancements to the system will require additional testing, including:
+
+Book borrowing and returning
+
+User authentication
+
+Data storage and retrieval
+
+Error handling and invalid input validation
+
