@@ -178,5 +178,3 @@ Each subclass provides its own implementation of this function, allowing the sys
 Summary
 
 The Smart Library Management System uses object-oriented design to structure the system into logical components. By separating responsibilities across classes such as User, Member, Librarian, Administrator, Book, LibrarySystem, and LibraryRules, the system achieves modularity and maintainability while enforcing key library policies such as borrowing limits and reservation expiration.
-
-Next: [[Detailed Design (Pseudo-code)]]
