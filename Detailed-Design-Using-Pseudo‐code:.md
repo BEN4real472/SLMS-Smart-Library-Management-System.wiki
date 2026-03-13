@@ -31,3 +31,23 @@ FUNCTION shutdownSystem()
 END FUNCTION
 
 END CLASS
+
+3.3 Pseudocode for LibraryRules Class
+
+The LibraryRules class stores the operational rules of the library such as borrowing limits and reservation periods.
+
+
+CLASS LibraryRules
+
+VARIABLE borrowLimit = 5
+
+VARIABLE reservationDays = 3
+
+FUNCTION displayRules()
+
+    DISPLAY "Maximum books allowed:", borrowLimit
+    DISPLAY "Reservation expiry period:", reservationDays
+
+END FUNCTION
+
+END CLASS
