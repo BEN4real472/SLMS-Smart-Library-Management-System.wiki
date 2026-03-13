@@ -49,3 +49,22 @@ The LibraryRules class manages operational policies such as borrowing limits, re
 LibrarySystem Class
 
 The LibrarySystem class controls the overall operation of the system, including system start-up, rule display, user dashboards, and system shutdown.
+
+
+2.4 Relationships Between Classes
+
+The relationships between classes in the SLMS demonstrate key object-oriented design principles.
+
+Inheritance
+
+Inheritance allows specialised classes to derive properties and behaviour from a general parent class. In the SLMS, the User class acts as the parent class, while Member, Librarian, and Administrator inherit from it. This relationship allows shared attributes and methods to be reused across different user roles.
+
+Encapsulation
+
+Encapsulation is achieved by storing class attributes as private or protected variables and providing controlled access through public methods. This protects internal data and ensures that system operations are performed through well-defined interfaces.
+
+Association
+
+Association relationships exist between classes that interact with one another. For example, the LibrarySystem interacts with Book, LibraryRules, and user classes to perform system operations.
+
+Object-oriented design principles such as inheritance, encapsulation, and modularity help improve system maintainability and scalability (Pressman and Maxim 2020).
