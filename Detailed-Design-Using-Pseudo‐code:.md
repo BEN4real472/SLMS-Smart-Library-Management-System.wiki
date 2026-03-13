@@ -1,0 +1,33 @@
+3. Provide Detailed Design Using Pseudocode
+
+3.1 Introduction
+
+Before implementing a software system, developers often design the system logic using pseudocode. Pseudocode is a structured representation of program logic that resembles programming syntax but remains independent of a specific programming language. It helps developers plan algorithms, identify logical errors, and clearly communicate system behaviour before implementation (Pressman and Maxim 2020).
+
+For the Smart Library Management System (SLMS), pseudocode is used to describe the behaviour of key classes and the overall system workflow.
+
+3.2 Pseudocode for LibrarySystem Class
+
+The LibrarySystem class controls the main operations of the library system, including system start-up, displaying system information, and system shutdown.
+
+CLASS LibrarySystem
+
+FUNCTION startSystem()
+
+    DISPLAY "Smart Library Management System Starting..."
+
+END FUNCTION
+
+FUNCTION displaySystemStatus()
+
+    DISPLAY "Library System Running Successfully"
+
+END FUNCTION
+
+FUNCTION shutdownSystem()
+
+    DISPLAY "System Shutting Down..."
+
+END FUNCTION
+
+END CLASS
