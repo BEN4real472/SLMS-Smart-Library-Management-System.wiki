@@ -1,10 +1,10 @@
-5.1 Introduction
+## 5.1 Introduction
 
 Testing is an essential stage of the software development process. It ensures that the system behaves as expected and that the implemented functionality satisfies the defined requirements. A structured test strategy helps identify potential defects and verifies that system components interact correctly (Myers, Sandler and Badgett 2011).
 
 The Smart Library Management System (SLMS) was tested using manual functional testing through the console interface. The testing process focused on verifying system start-up, dashboard functionality for different user roles, and system shutdown procedures.
 
-5.2 Testing Approach
+## 5.2 Testing Approach
 
 The testing strategy for the SLMS focuses on validating the following system operations:
 
@@ -64,12 +64,12 @@ This environment ensures that the system can be compiled and executed correctly 
 | Administrator Dashboard | Access the administrator interface | Administrator dashboard menu displayed |
 | System Shutdown | Close the system | System displays shutdown message |
 
-5.5 Test Results
+## 5.5 Test Results
 
 All test cases were executed successfully. The system correctly displayed the expected outputs for each user role and system function. The successful execution of these tests confirms that the implemented classes and system structure operate according to the defined requirements.
 
 
-References
+## References
 
 Gamma, E., Helm, R., Johnson, R. and Vlissides, J. 1994, Design Patterns: Elements of Reusable Object-Oriented Software, Addison-Wesley, Boston.
 
