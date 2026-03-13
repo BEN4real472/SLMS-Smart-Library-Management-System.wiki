@@ -51,3 +51,8 @@ FUNCTION displayRules()
 END FUNCTION
 
 END CLASS
+
+
+3.4 Pseudocode for Member Class
+
+The Member class represents a library user who can borrow, return, and reserve books.
