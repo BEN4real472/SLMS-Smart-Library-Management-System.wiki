@@ -86,3 +86,20 @@ FUNCTION librarianDisplayDashboard()
 END FUNCTION
 
 END CLASS
+
+3.6 Pseudocode for Administrator Class
+
+The Administrator class manages system-level operations and policies.
+
+CLASS Administrator INHERITS User
+
+FUNCTION adminDisplayDashboard()
+
+    DISPLAY "Administrator Dashboard"
+    DISPLAY "1. Manage Users"
+    DISPLAY "2. Update Library Rules"
+    DISPLAY "3. Monitor System"
+
+END FUNCTION
+
+END CLASS
