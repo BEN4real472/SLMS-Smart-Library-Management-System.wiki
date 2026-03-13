@@ -137,3 +137,16 @@ CALL displaySystemStatus()
 CALL shutdownSystem()
 
 END PROGRAM
+
+3.8 Design Rationale
+
+The pseudocode structure reflects the object-oriented design of the Smart Library Management System. Each class is responsible for a specific set of operations, which promotes modular system architecture and improves maintainability. Object-oriented design techniques such as class decomposition and modularity help simplify system complexity and support scalable software development (Sommerville 2016).
+
+
+References
+
+Gamma, E., Helm, R., Johnson, R. and Vlissides, J. 1994, Design Patterns: Elements of Reusable Object-Oriented Software, Addison-Wesley, Boston.
+
+Pressman, R.S. and Maxim, B.R. 2020, Software Engineering: A Practitioner’s Approach, 9th ed., McGraw-Hill Education, New York.
+
+Sommerville, I. 2016, Software Engineering, 10th ed., Pearson Education Limited, Harlow.
