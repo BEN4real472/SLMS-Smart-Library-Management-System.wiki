@@ -1,3 +1,14 @@
+2. Create a Class Diagram
+
+2.1 Introduction
+
+A class diagram is a fundamental modelling tool used in object-oriented software design. It visually represents the structure of a system by illustrating classes, their attributes, methods, and the relationships between them. Class diagrams help developers understand how different components of a system interact and support the design of modular and maintainable software systems (Sommerville 2016).
+
+The Smart Library Management System (SLMS) uses a UML class diagram to model the relationships between the major components of the library system, including users, books, and library rules.
+
+
+
+
 <div align="center">
 
 <a href="https://github.com/user-attachments/assets/82b4235d-5eb4-4631-8b9b-b9c5b97465d6" target="_blank">
