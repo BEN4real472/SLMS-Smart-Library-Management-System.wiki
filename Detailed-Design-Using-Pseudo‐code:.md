@@ -73,3 +73,16 @@ END CLASS
 3.5 Pseudocode for Librarian Class
 
 The Librarian class allows library staff to manage books stored within the system.
+
+CLASS Librarian INHERITS User
+
+FUNCTION librarianDisplayDashboard()
+
+    DISPLAY "Librarian Dashboard"
+    DISPLAY "1. Add Book"
+    DISPLAY "2. Update Book"
+    DISPLAY "3. Remove Book"
+
+END FUNCTION
+
+END CLASS
