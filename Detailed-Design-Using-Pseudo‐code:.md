@@ -69,3 +69,7 @@ FUNCTION memberDisplayDashboard()
 END FUNCTION
 
 END CLASS
+
+3.5 Pseudocode for Librarian Class
+
+The Librarian class allows library staff to manage books stored within the system.
