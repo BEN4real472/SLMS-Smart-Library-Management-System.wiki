@@ -1,9 +1,8 @@
-Test Strategy for Smart Library Management System (SLMS)
-1. Overview
+5.1 Introduction
 
-The test strategy for the Smart Library Management System (SLMS) is designed to verify that all functional requirements of the partial system operate correctly. The system will be tested using functional testing, unit testing, and integration testing to ensure that the various components of the system work individually and together as expected.
+Testing is an essential stage of the software development process. It ensures that the system behaves as expected and that the implemented functionality satisfies the defined requirements. A structured test strategy helps identify potential defects and verifies that system components interact correctly (Myers, Sandler and Badgett 2011).
 
-Testing will focus on verifying that the system correctly initializes, displays menus, processes user choices, and performs actions associated with the different user roles such as Member, Librarian, and Administrator.
+The Smart Library Management System (SLMS) was tested using manual functional testing through the console interface. The testing process focused on verifying system start-up, dashboard functionality for different user roles, and system shutdown procedures.
 
 
 2. Testing Approach
