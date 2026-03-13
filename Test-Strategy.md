@@ -4,157 +4,77 @@ Testing is an essential stage of the software development process. It ensures th
 
 The Smart Library Management System (SLMS) was tested using manual functional testing through the console interface. The testing process focused on verifying system start-up, dashboard functionality for different user roles, and system shutdown procedures.
 
+5.2 Testing Approach
 
-2. Testing Approach
+The testing strategy for the SLMS focuses on validating the following system operations:
 
-The testing strategy includes the following methods:
+System initialisation
 
-Unit Testing
+Display of library rules
 
-Unit testing focuses on testing individual classes and methods in isolation to ensure that each component behaves as expected.
+Member dashboard functionality
 
-Examples of units tested:
+Librarian dashboard functionality
 
-LibrarySystem
+Administrator dashboard functionality
 
-LibraryRules
+System shutdown behaviour
 
-Member
+Each test case verifies whether the system produces the expected output when a particular function is executed.
 
-Librarian
-
-Administrator
-
-Each class method such as startSystem(), displayRules(), and dashboard functions will be tested separately.
-
-Integration Testing
-
-Integration testing verifies that the classes interact correctly with one another.
-
-Examples:
-
-main.cpp interacting with LibrarySystem
-
-Member class interacting with LibraryRules
-
-Dashboard functions being called from the menu
-
-Functional Testing
-
-Functional testing ensures that the system meets its expected behavior from a user perspective.
-
-Examples:
-
-System startup messages
-
-Menu display
-
-Correct dashboard display based on user selection
-
-System shutdown process
-
-
-### 3. Test Environment
+<html>
+<body>
+<!--StartFragment--><h2 data-section-id="btfib2" data-start="1492" data-end="1515">5.3 Test Environment</h2>
+<p data-start="1517" data-end="1580">The SLMS was developed and tested in the following environment.</p>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+ 
 
 | Component | Description |
 |-----------|-------------|
 | Programming Language | C++ |
-| IDE | Microsoft Visual Studio |
-| Operating System | Windows 11 |
+| Development Environment | Microsoft Visual Studio |
 | Compiler | MSVC (Visual Studio C++ Compiler) |
+| Operating System | Windows 11 |
 
-
-| Test Case ID | Test Objective | Input | Expected Output | Actual Result | Status |
-|--------------|---------------|-------|----------------|---------------|--------|
-| TC01 | Verify that the system initializes correctly | Run the program | System displays startup message | "Smart Library Management System Starting..." displayed | Pass |
-| TC02 | Verify that library rules are displayed | Select option 1 from menu | Reservation rule displayed | "Reservation expires after 3 days." | Pass |
-| TC03 | Verify member dashboard display | Select option 2 | Member dashboard message displayed | "Displaying member dashboard..." | Pass |
-| TC04 | Verify librarian dashboard display | Select option 3 | Librarian dashboard message displayed | "Displaying librarian dashboard..." | Pass |
-| TC05 | Verify administrator dashboard display | Select option 4 | Administrator dashboard message displayed | "Displaying administrator dashboard..." | Pass |
-| TC06 | Verify system exit | Select option 5 | System shutdown message displayed | "Shutting down Library System..." | Pass |
-
-
-5. Expected Outcomes
-
-The expected outcome of the testing process is to ensure that all system components operate as intended and that the system correctly responds to user inputs. Successful test results confirm that the system meets the functional requirements of the partial implementation.
-
-
-6. Future Testing Considerations
-
-Future enhancements to the system will require additional testing, including:
-
-Book borrowing and returning
-
-User authentication
-
-Data storage and retrieval
-
-Error handling and invalid input validation
+This environment ensures that the system can be compiled and executed correctly within a standard development platform.
 
 
 
-7. Limitations of the Partial System and Future Improvements
-
- Limitations of the Current System
-
-The current implementation of the Smart Library Management System (SLMS) represents a partial prototype designed to demonstrate the fundamental structure and object-oriented design of the system. While the system successfully models key components such as users, books, and library rules, several limitations remain.
-
-Limited Functionality
-
-The current version primarily demonstrates system initialization and role-based dashboard displays. Core library operations such as borrowing books, returning books, and managing book inventory are not fully implemented.
-
-No Persistent Data Storage
-
-The system currently does not store data permanently. All information such as users and books exists only during program execution. Once the program terminates, the data is lost. A real-world system would require database integration or file-based storage.
-
-Simplified User Interaction
-
-The interaction with the system is basic and console-based. While the menu-driven interface allows users to navigate the system, it does not include advanced features such as user authentication, role-based login, or input validation.
-
-No Error Handling
-
-The current system has minimal error handling. Invalid inputs or unexpected user behavior may not be properly managed, which could affect system reliability.
-
-Limited Book Management
-
-Although a Book class exists, the system does not yet implement features for adding, removing, searching, or updating books within the library collection.
+</div></div><!--EndFragment-->
+</body>
+</html>
 
 
-7.2 Future Improvements
-
-To transform the SLMS prototype into a fully functional system, several enhancements can be implemented in future development stages.
-
-User Authentication System
-
-A login system could be implemented to allow users to securely access the system based on their roles (Member, Librarian, Administrator). This would improve system security and role management.
-
-Book Borrowing and Return System
-
-Future versions could allow members to borrow and return books. The system could track book availability and update book status automatically.
-
-Database Integration
-
-The system could be connected to a database management system such as MySQL or SQLite to allow persistent storage of books, users, and transactions.
-
-Advanced Book Management
-
-Additional functionality could allow librarians to:
-
-Add new books
-
-Remove books
-
-Search for books
-
-Update book details
-
-Improved User Interface
-
-The system could be enhanced with a graphical user interface (GUI) or a web-based interface to improve usability and user experience.
-
-Error Handling and Validation
-
-Future development could include more robust input validation and exception handling to ensure that the system handles invalid inputs gracefully.
 
 
-The current implementation successfully demonstrates the core architecture and object-oriented design principles required for a Smart Library Management System. With further development and integration of advanced features, the system can evolve into a comprehensive library management solution capable of supporting real-world library operations.
+
+<html>
+<body>
+<!--StartFragment--><h2 data-section-id="3wh1mj" data-start="1933" data-end="1950">5.4 Test Cases</h2>
+<p data-start="1952" data-end="2058">The following test cases were used to verify the correct behaviour of the Smart Library Management System.</p>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+ 
+
+| Test Case | Description | Expected Result |
+|-----------|-------------|----------------|
+| System Initialisation | Start the library system | System displays start-up message |
+| Display Library Rules | Execute the LibraryRules function | Library rules displayed correctly |
+| Member Dashboard | Access the member interface | Member dashboard menu displayed |
+| Librarian Dashboard | Access the librarian interface | Librarian dashboard menu displayed |
+| Administrator Dashboard | Access the administrator interface | Administrator dashboard menu displayed |
+| System Shutdown | Close the system | System displays shutdown message |
+
+5.5 Test Results
+
+All test cases were executed successfully. The system correctly displayed the expected outputs for each user role and system function. The successful execution of these tests confirms that the implemented classes and system structure operate according to the defined requirements.
+
+
+References
+
+Gamma, E., Helm, R., Johnson, R. and Vlissides, J. 1994, Design Patterns: Elements of Reusable Object-Oriented Software, Addison-Wesley, Boston.
+
+Myers, G., Sandler, C. and Badgett, T. 2011, The Art of Software Testing, 3rd ed., John Wiley & Sons, Hoboken.
+
+Pressman, R.S. and Maxim, B.R. 2020, Software Engineering: A Practitioner’s Approach, 9th ed., McGraw-Hill Education, New York.
+
+Sommerville, I. 2016, Software Engineering, 10th ed., Pearson Education Limited, Harlow.
