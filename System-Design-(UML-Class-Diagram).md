@@ -68,3 +68,33 @@ Association
 Association relationships exist between classes that interact with one another. For example, the LibrarySystem interacts with Book, LibraryRules, and user classes to perform system operations.
 
 Object-oriented design principles such as inheritance, encapsulation, and modularity help improve system maintainability and scalability (Pressman and Maxim 2020).
+
+
+<html>
+<body>
+<!--StartFragment--><h2 data-section-id="navg09" data-start="4451" data-end="4491">2.5 Object-Oriented Design Principles</h2>
+<p data-start="4493" data-end="4572">The SLMS demonstrates several important object-oriented programming principles:</p>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+ 
+
+
+
+</div></div><!--EndFragment-->
+</body>
+</html>
+
+| Principle | Application in SLMS |
+|-----------|---------------------|
+| Inheritance | Member, Librarian, and Administrator inherit from the User class. |
+| Encapsulation | Class attributes are protected and accessed through public methods. |
+| Polymorphism | Different user roles implement role-specific behaviours. |
+| Modularity | The system is divided into multiple independent classes. |
+
+
+References
+
+Gamma, E., Helm, R., Johnson, R. and Vlissides, J. 1994, Design Patterns: Elements of Reusable Object-Oriented Software, Addison-Wesley, Boston.
+
+Pressman, R.S. and Maxim, B.R. 2020, Software Engineering: A Practitioner’s Approach, 9th ed., McGraw-Hill Education, New York.
+
+Sommerville, I. 2016, Software Engineering, 10th ed., Pearson Education Limited, Harlow.
