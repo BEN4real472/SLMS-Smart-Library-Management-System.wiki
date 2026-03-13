@@ -56,3 +56,16 @@ END CLASS
 3.4 Pseudocode for Member Class
 
 The Member class represents a library user who can borrow, return, and reserve books.
+
+CLASS Member INHERITS User
+
+FUNCTION memberDisplayDashboard()
+
+    DISPLAY "Member Dashboard"
+    DISPLAY "1. Borrow Book"
+    DISPLAY "2. Return Book"
+    DISPLAY "3. Reserve Book"
+
+END FUNCTION
+
+END CLASS
