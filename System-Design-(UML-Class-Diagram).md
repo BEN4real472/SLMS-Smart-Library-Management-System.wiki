@@ -6,6 +6,9 @@ A class diagram is a fundamental modelling tool used in object-oriented software
 
 The Smart Library Management System (SLMS) uses a UML class diagram to model the relationships between the major components of the library system, including users, books, and library rules.
 
+2.2 UML Class Diagram
+
+Below is the UML class diagram representing the structure of the Smart Library Management System.
 
 
 
