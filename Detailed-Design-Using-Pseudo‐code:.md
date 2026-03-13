@@ -103,3 +103,37 @@ FUNCTION adminDisplayDashboard()
 END FUNCTION
 
 END CLASS
+
+3.7 Main Program Pseudocode
+
+The main program coordinates the interaction between all system classes.
+
+BEGIN PROGRAM
+
+DISPLAY "Smart Library Management System Starting..."
+
+CREATE LibrarySystem object
+
+CALL startSystem()
+
+CREATE LibraryRules object
+
+CALL displayRules()
+
+CREATE Member object
+
+CALL memberDisplayDashboard()
+
+CREATE Librarian object
+
+CALL librarianDisplayDashboard()
+
+CREATE Administrator object
+
+CALL adminDisplayDashboard()
+
+CALL displaySystemStatus()
+
+CALL shutdownSystem()
+
+END PROGRAM
