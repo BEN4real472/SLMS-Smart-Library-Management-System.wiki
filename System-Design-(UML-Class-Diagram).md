@@ -18,3 +18,34 @@ Below is the UML class diagram representing the structure of the Smart Library M
 Figure 1: UML Class Diagram for the Smart Library Management System
 
 
+2.3 Class Structure
+
+The SLMS is designed using several classes that represent the key entities in the library system.
+
+User Class
+
+The User class acts as the base class representing all users of the system. It contains common attributes such as user ID, name, email, and password. This class provides shared functionality that can be reused by specialised user roles.
+
+Member Class
+
+The Member class represents library members who interact with the system to borrow, return, and reserve books. Members can also access a dashboard that displays their current activities within the library system.
+
+Librarian Class
+
+The Librarian class represents library staff responsible for managing book records and assisting members. Librarians can add, update, and remove books from the system.
+
+Administrator Class
+
+The Administrator class is responsible for managing system operations, including maintaining system rules and overseeing user management.
+
+Book Class
+
+The Book class represents library books stored within the system. Each book contains attributes such as a book identifier, title, author, status, and due date. This class allows the system to track the availability and borrowing status of each book.
+
+LibraryRules Class
+
+The LibraryRules class manages operational policies such as borrowing limits, reservation periods, and late return penalties. Separating these rules into a dedicated class allows the system to modify policies without affecting the core system logic.
+
+LibrarySystem Class
+
+The LibrarySystem class controls the overall operation of the system, including system start-up, rule display, user dashboards, and system shutdown.
