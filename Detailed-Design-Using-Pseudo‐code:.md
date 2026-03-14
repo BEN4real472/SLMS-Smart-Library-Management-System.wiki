@@ -1,16 +1,16 @@
-3. Provide Detailed Design Using Pseudocode
+## 3. Provide Detailed Design Using Pseudocode
 
-3.1 Introduction
+## 3.1 Introduction
 
 Before implementing a software system, developers often design the system logic using pseudocode. Pseudocode is a structured representation of program logic that resembles programming syntax but remains independent of a specific programming language. It helps developers plan algorithms, identify logical errors, and clearly communicate system behaviour before implementation (Pressman and Maxim 2020).
 
 For the Smart Library Management System (SLMS), pseudocode is used to describe the behaviour of key classes and the overall system workflow.
 
-3.2 Pseudocode for LibrarySystem Class
+## 3.2 Pseudocode for LibrarySystem Class
 
 The LibrarySystem class controls the main operations of the library system, including system start-up, displaying system information, and system shutdown.
 
-CLASS LibrarySystem
+## CLASS LibrarySystem
 
 FUNCTION startSystem()
 
@@ -32,12 +32,12 @@ END FUNCTION
 
 END CLASS
 
-3.3 Pseudocode for LibraryRules Class
+## 3.3 Pseudocode for LibraryRules Class
 
 The LibraryRules class stores the operational rules of the library such as borrowing limits and reservation periods.
 
 
-CLASS LibraryRules
+## CLASS LibraryRules
 
 VARIABLE borrowLimit = 5
 
@@ -53,7 +53,7 @@ END FUNCTION
 END CLASS
 
 
-3.4 Pseudocode for Member Class
+## 3.4 Pseudocode for Member Class
 
 The Member class represents a library user who can borrow, return, and reserve books.
 
@@ -70,7 +70,7 @@ END FUNCTION
 
 END CLASS
 
-3.5 Pseudocode for Librarian Class
+## 3.5 Pseudocode for Librarian Class
 
 The Librarian class allows library staff to manage books stored within the system.
 
@@ -87,7 +87,7 @@ END FUNCTION
 
 END CLASS
 
-3.6 Pseudocode for Administrator Class
+## 3.6 Pseudocode for Administrator Class
 
 The Administrator class manages system-level operations and policies.
 
@@ -104,7 +104,7 @@ END FUNCTION
 
 END CLASS
 
-3.7 Main Program Pseudocode
+## 3.7 Main Program Pseudocode
 
 The main program coordinates the interaction between all system classes.
 
@@ -138,12 +138,12 @@ CALL shutdownSystem()
 
 END PROGRAM
 
-3.8 Design Rationale
+## 3.8 Design Rationale
 
 The pseudocode structure reflects the object-oriented design of the Smart Library Management System. Each class is responsible for a specific set of operations, which promotes modular system architecture and improves maintainability. Object-oriented design techniques such as class decomposition and modularity help simplify system complexity and support scalable software development (Sommerville 2016).
 
 
-References
+## References
 
 Gamma, E., Helm, R., Johnson, R. and Vlissides, J. 1994, Design Patterns: Elements of Reusable Object-Oriented Software, Addison-Wesley, Boston.
 
