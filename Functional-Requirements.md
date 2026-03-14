@@ -62,7 +62,7 @@ The Smart Library Management System must operate under several operational const
 
 These constraints are managed through the LibraryRules class to allow policies to be modified without altering the core system structure.
 
-1.5 Non-Functional Requirements
+## 1.5 Non-Functional Requirements
 
 Non-functional requirements describe the quality characteristics that the system must satisfy.
 
@@ -84,7 +84,7 @@ The system is structured using multiple classes including User, Member, Libraria
 
 Object-oriented design principles promote modularity and reuse of software components, making systems easier to maintain and extend (Gamma et al. 1994).
 
-References
+## References
 
 Gamma, E., Helm, R., Johnson, R. and Vlissides, J. 1994, Design Patterns: Elements of Reusable Object-Oriented Software, Addison-Wesley, Boston.
 
